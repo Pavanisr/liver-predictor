@@ -1,7 +1,7 @@
 from flask import Flask,render_template,request
 import pickle
 
-
+#app
 
 app= Flask(__name__)
 
